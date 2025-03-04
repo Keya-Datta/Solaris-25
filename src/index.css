@@ -1,0 +1,13 @@
+* {
+  padding: 0;  /* Remove padding from all elements */
+  margin: 0;   /* Remove margin from all elements */
+}
+
+html,
+body,
+#root {
+  width: 100%;   /* Set width to 100% for entire page */
+  height: 100%;  /* Set height to 100% for entire page */
+  margin: 0;     /* Remove margin from html, body, and root */
+  padding: 0;    /* Remove padding from html, body, and root */
+}
